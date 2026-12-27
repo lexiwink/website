@@ -52,7 +52,7 @@ main {
 .type::before {
   content: "a";
   left: -.147em;
-  top: -.305em;
+  top: -.435em;
   transform: rotate(-15deg);
 }
 .type::after {
@@ -115,7 +115,6 @@ p {
 ::selection { background: #b2f6db; color: #191635; }
 @media (max-aspect-ratio: 4/5) {
   .type { font-size: min(94vw, 53vh); }
-  .type::before { top: -.31em; }
   .type::after { bottom: -.254em; }
   h1 { margin-top: .42em; }
   p { margin-top: .65em; }
