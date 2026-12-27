@@ -1,0 +1,15 @@
+# LexiWink
+
+> A font that looks out for your words.
+
+LexiWink is an experimental proofreading font project. Its goal is to flag likely writing mistakes while keeping the text you type, edit and copy intact. The first language under development is German.
+
+## Project
+
+- [LexiWink](https://lexiwink.com/) — Official project homepage.
+- [LexiWink on GitHub](https://github.com/lexiwink) — The organization behind the project.
+- [Website source](https://github.com/lexiwink/website) — Public source for the landing page.
+
+## Current status
+
+The project is in development. The website has no font download or online text checker.
