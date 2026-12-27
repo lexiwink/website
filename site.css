@@ -1,0 +1,241 @@
+@font-face {
+  font-family: "DM Sans";
+  font-weight: 400;
+  src: url("data:font/woff2;base64,d09GMgABAAAAAAeEABAAAAAADyAAAAcmAAQBBgAAAAAAAAAAAAAAAAAAAAAAAAAAGjYbhDAcgU4GYD9TVEFUXgCBDBEICokwh0IBNgIkA0wLKAAEIAWHPgcgDAcb8gwjEWaEdGBkf3XAG1IfXTggRsSA2JG2+FWtPupXLobiZ/gXzzJgGL1s7ya8zr7vwhjR82O02XeukEwjoZhKJHKZlEiJUkyb6vefaNv/ubsDD3cAs0HAqCQEmxVeZLTxK2LwnABdqwRvCRLdtO0F8B8AR3oW03JjmbicYF2gD3y01urOP9peO7aR0olxuXkfzAdPLw1vZiFa+tDQKuJNtIs3QhVNhEgIidAzqzoDhYvYK0RuaO6IjmdHKGAQLAJFREREwRPx4kWgRNRI/lciDCUEgX4x0gkbzQ4ntDd7jhkGLQa0X0Bu9B01DCoQEIxARSDphPhhoItOrGKVqhEFwihJOMLarovQFh1t0dcWA2013j4SvNWCg/Bss0oqBtlJ46CmBgBoAW29QGsvtBdoBi3soQtnj99L5QSjuXTEVDd9lSFnbT4Vnui63jBdFgwuoekTaolOcgbdJsEp4kPWsUhwq7uJtDxxPnxoOPi4BTWAOYXW0r2UPEAPBuhnoACi7oJEn++oImE8dAAMINCvjyV4VdYDH+VgLdW6TlVRKN5Q5mx0jcYdZZ2Mu+ocxv11NXQQMR5stE8B7VeIMAAqixd6Dx0BPzFxyM2B/XtCBwKiMkD0zUq6olBVydpXWwh4aQ5Vsk9HTM0dECzOypQVUEDdF9yAHaI/OY30pMgTxgXasqfOghtYYGLHB/8f6fiabBAgP+sKYIEghKiIYJII1hDujBg9iVTA3SsDxpAH6I+uTAq5jCIfOuuFJ2lBByJEQysAb/U7CISEwolAOTwTdT8XMwHM50UkiZKsTE999DPAEMONNd7E1lDHDTbMqO+wfdpUSoV8LpNOJuJIftJB7TcCwhewDExDLgB5iWEwCKBCosoRh9Ds7Ud6mW7Ef1TDAnsY9456eaf6871Laj6YD5S6UReXSyPLi9raaGZ7O+czTz2SFrWESbsPVrO4tRXV30wbjly407z48e3TIXXlB0fMOPqw52bEy5NEzsK0Jy1czdJo5qqSES0tynC7XDHz9GPOId2/AHacNOBdXKDjTrPEmVrj11AnF3fr+6oVnPGqJ5HLGg2PF6QVcy1EaJLxvD3JfnBls1fHNx59yKe6fJxmHnqUfe7Rs2Pm88nStmfSoieYO/gw627rS2cejfOFRYm4i4OTasZVziGvpHGBezhVhsivRp0jLbwT7yh1roSfwS11ypc7SwtBrgGbZ7tGM6/zxUcx40gEXe6IcpSWRrQ2hp8OrChitwVf8qJ98SZzfEamuUdM+dyUZ2GHx6VWpUxrlgutXY0Z5i7pSZ2Kc+3MjTWfbFr5mfVLRtXoxGlp5zaEhM5X6LltaGXBeIejYNywCltxl7QlCc4XDmUj/gipCtFb0+0pcc78vDi5S09Pgyg5Lz/Oec7oZU79Z6HyrIkGjbFyxwlLlAXmF84kLOmUkZ0vJyd1tyU26R0ljqKEyjhTTR7HlO993/pY/ou4T9rOTfwCw3q//3CILkxzZ+YVyMkp3WxJzhhHub0ovizW6MjTwMjNw0tLxtU1lI4bUWq2DiuV3vr6snHDYVZLgi0+SS4pTXRa4xPjq+O50klLlEHz9qcpuoPqqoNT3ZFRK+4GlaYyiLykS1x2dWOz7e9BsfqW3v6Rz0eNU/w8+lyfkFDeaMhp6F2jsjVVDUpNUUT6HavqF9QQHp+dklwlG6FOKgvVlecFuy1uaaJt0irLquCU+tRsK/7h+c1Jyd2tyU6DvcxeGF8Ra3Tg5WqdfziYC8OOZeLI6t/3ow54TjnQfdr+H5wD8qrfj7Mve5ePFVMeTfINv3v9xO4ZODzDVfYaFzqDBc0ieN4PQUE/gC3DQI8OcQLMAVOQ9/Xi3v8LEOiMcuhv59XunoXfVKL4BTyfGDUC4F3z+nr4t5j6qF6gmwAI/ATT6g8Swbsbkf/mJsrEXhsQUVEyajTS4oR/lTDnD2bvY3MVM1cD0jIK5vwmIQugqyJF9begSuRfGfwjAR5iFQIT0gj8iTRUYtERlyCiTg/AAwBIonUAhNBzUpTujmQi/CYV8uMnlcJSKzXRZVCcVnYtiUcqBNUt6QF1vZWsERqXflT1mQyhru8uSiip/lLhaGInriorPnAMK8BeQegvYPexPFi7RMOf9kSdwFeIi1HBy0K+7bVoWlaTiYIv9SOm4j0JkQ2UiOV79N+sLroqkh/FFuXA+LgCxTBCe7RajdrajqiLKm/yUppC+IiXQCp1Z/CthJDwhJ9zw7sxVJPimQddYK+oRMnDS9LIifiiCLUiVDbUH/rw4R8iBfAHN9l/IL7dZC54Zes18tp5bg2VJi9IsFjhA26e0nEi3k/4AbwE/hrK5OhRJiJIyZ0NqCW0mnzw7P1eLrIfJFOeJzclwR0Z9Go4t/CsMDzlwMcADW+Kp8r5OjMrCPPE1zQ929cPH9OT5QHgfxZcXvEC/XNPMAwAAA==") format("woff2");
+}
+@font-face {
+  font-family: "DM Sans";
+  font-weight: 700;
+  src: url("data:font/woff2;base64,d09GMgABAAAAAAUAABAAAAAAClwAAASkAAQBBgAAAAAAAAAAAAAAAAAAAAAAAAAAGhwbgXwccgZgP1NUQVRaAGQRCAqEDIMjATYCJAMsCxgABCAFhyYHIAwHG8UIUZRLzvQ0PxJjY2bNQxNNNLZfFRsGj6hu4uH7/Wjn3vdXVNMiSVQjySwSOkMKOx2PNI9k0ekm///atD8DqZGqT1WFJrQhUvLCrJke1St7FNeTeQP818L+n8OlfWot0H5rEIaRrfGb1nu/rVFZLysqwADDtu7bNCYvXnR2tp4vQDhgukV2Z9byIv6vCLQDUgqV0KhZCLSaFw/vKq5sBJtrPB0EGxXU/yHEVcE0CBYIhEpqllqtgXRjUYwigiFF0aRFaKkfQSqEUr+GncHinIkUmnjq+h1tfQrW5/sJSH1bi9Ag5LjQzKE5vwmgErBtaJAak2X17oe0C932ADRsby8i4L+zvjFWH8xr15zKaxTXV6Ttkuc1SaUP2tDMjXIOJ6lUeQAPgYK8jVsBHKTDxFmIjxgeBvwV9h6tKYHtUGl8efrvPED5ipKBgPiJhwBMc4OEZgX9GCzBN43yRGTBrYsaiizFZcrrkQesUS8fCKKfDUIQ3TkEoEgZYwABEmwK9jtYx4Budhgc0kIg0hk0vg56397utrapzW1sBcS7iRD1f7YIbWAQaMMdAA8BtOuAQqHsRDh37GjsXoxZJWvOutooOQXHWgPXzXWhHn4/nVbtqJVfePs2mnHnDrfo1i2YPt1Jiax3XrdaePYMwPSDl7hFFzy5zTdvcgyHuxeOoBmjUHUYpg8pi6zbW7hWJCgVHCvyTWg/ShVbMTO0ugMw19JcMb+Fa2yyakaNTu4xHnbR0LyGBBGuHz+9fII/LPNfs8gfJs6uGDq9Y85fWPgXEtoqaW4urarJHS8XVlVIeVlSiZX7+IZ6R/Imxn+rbdxE2EdjUJDtiYWP8yp6IqDo57wf+ZmB7/383gcGxVnIh/aExbcdz7zY9sNL51r06eq8q/rFxlnWgXgqISOnKSFSVRYw1yUzJsm/5n64NfTd/e2XV47fAzK+IlNZMX4vUKPsDR6FHp45r0JP63mC2SIFGrXuAQw7gKf41JSngFBF49bV+w732GZ+s2DKFwDeTCBGAD43r6sFqL8wz/AtQBolCC5w7He1YHofQLzmthxVlNGKmiz3yHaIDwfJwdnhijMfRNcMjgBh2mYR1o0BScBRXR4DI6oWLAPkMHRaxtTsPhZLRrAy7D022BAYGw1GJnbEbNTrOq1JahPNhnMXtmjPJ9jNwn1Bvzxf4Shlvn55Y6zyHRSQGE1gIhqgQRHxYsVJRDTSEBCFqhANeINkRC0TiZZAhSLyjEFpSExkRCgNijKSpYsRY4DIV43RJ5qKxAB/pUQyQE/QTzKIksVQM4iCeoXN4Xr5JHpqiaLFipUoQ4kaNUpkNA4rqSjafhXhCm4mzJvE8boJqpdBP0ns88g6xIqWJlqCWF0j+XeNxDGSxSvwj0sSVm0cnmlPg01ies4qAka9QI0YkwM1mJJ0/9/aoEwlooaRYBC7u5JDZNsVQZw/DJ5nx5HD82nmjcUT6WPo81clx52cv9o/Muepyw2m0pFzZpnqLpHx3DiajBeL5mCajRg1ilV2o5oG/pnXeHqkGU8kfP7h28txEpm2DG0VqdSTGKxXZYB6s3ie/+dvQP/njF0CAAA=") format("woff2");
+}
+@font-face {
+  font-family: "Fraunces";
+  font-style: italic;
+  src: url("data:font/woff2;base64,d09GMgABAAAAAAWwAA8AAAAACpgAAAVYAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAG3QcSgZgP1NUQVSBFAA8EQgKhXiFOQE2AiQDEAsKAAQgBYdqByAMBxtJCSMRtoNySkPwzwK74XpCCeEMkdiUsTSUTVEUj6WRhilHioPI7W2Wzf2n0zBhx0P92n+e7rkPlgjVd8vkgFmTigzLVMojqtTaAMMEwFCdFlfSJhWk2R7IV7uk12NaMr4xwcq1zhX8/+9VzlwWnBcjEMsJ0s/LmItyYmMtD2hAQ2u1WFoCBe3xRQWFYhVkdzhxGW8U6Gys2XLh4pUbdT+84/RR3RX4IeoO7Tl5VJsopUj1+21pqIKxpkoVGAgIyXChZYOPrejkWVLEQrPX26UsjXsaNPqWiRr2QHYdb+aK2QmJyYenbVqwkRvj7Wg9/n/SaWx6Qv8M1RONBIxUCaGtgb4KOuSx46cuBjasWbwxUpzbt/90hNyyZvWKqFQHTu84HG1F21AzLZRCRh8Ag5BSxsCoILYSv0oVMRSA61Ih2oLrXKvrGokKfVUCfRUT0VSENN6Ouoa9//rdukMAQtS1HggFtNHC/3ELUAApVY2SoxUg4JkZk0EnWfGyWH0/Q20GMwCkRVfIzO579+wlQG7wxv5eDAM3wKfMDQMDzBEALkIVfvvuMUhZlw/sk68vcmZubSHbruWLYdsMAGwSkgKAuL65evECKrqxy7yX3N7VxdY8fUzmu7nBAKwb+92wTcsI/wwwab7Hd++m77ANgAfTJ9cy2OQbOYbF6uhkme0hrOk6uEiGPrDMVj8kOLck6jS2dUY46nrJhQt05bNXW8w/pK+q8/Y9/f5hpnZS8qIB5ppGBt3eDBVoEk1n+ZiJFhq8PdX0cs7xaeSY6ikVyjPF01nxJbE5chMqmo5nAt0Do0soG0m8LTfy+8fTz/UjbcOZA1jp8wd0NgCJH2QjK+Gn75fm2Ke1QeUT/YVPPVktIsK5UqkbMXepsvWvomfJYUY6gZmOC5vwnWBgi5gOoJS4TB9T5atPOnhzPx4fWQlDM26Bug28nhXiQNn3VTu+Yv78oiTbcufHq2hSha/NYkv5I+vCgdeF7v85+hhTYs6G64BVnHeFpmkEcgHqmcsXHsIPPzKY8KDc9XyNLauig+8z1DN1qz6pDQ/WiZVwNJfzQ9Qapo46BVypnInVLZEsiAKafZf0MmZnFmd8Rbl1eMYD79o+Dl8GC7pscxdtpipNI65/QXYj1MGOpZGykItro/xzm/R+YKxb04z8JK0BnZF1dLTGRdnDCpK3YfXDLH5MPtIDdb5ZkRvqvfEGVnMW3jsegTmhA8I19IZO6Rl257aSDylmLJTC6+rJISnEsYNf63L/49P/+A5wXCDofPujT+5UHb+1q9bb8M4z06bwxeZ6i/rR/083Xmw8kJqSlurnbm9ch6h16kr1PrjE9KWizO6yzPiGGvhII8MQgWKXqqce/LFe7qtE6YQHFUHo6UFIXT0JldmegmK4b6FhdpBC0/BQgW4xOpwk3c3PFKlgYE5B6JpvQeqZN1DpnJ+PtefiiD7VpB9hoO759/OG6lkRW2Bx4oEpCaINpUIyAPsKHD5vaH4c/YcWrE2S8dfW0IFybZFMnUkIEt/vfHM/0vJ94f4/2fx9LLQDjvnRpidZYGIrniplirlCYv32obdvt5vI6u6QLISOuIaAROAkjJN7+9ZrmXThU4EWeYyK9jAkWRr1jHYrvSOmed4Hh2pQ3TKE+s4s/4FHwD6NXbvJHFa8zcQIk/OecJle60JJ9en2Hl87q8DHTQYkVeO+CLB4p4ogNH6osynCqnCt54u2za1WPm/9TInbVs7q9bPIkSnkV8N5a9MKC0m/HT8POynEE95lrW/SzydknfYiVwl24hns41sUHLXYuATb8Q+L332/BaVY9kLc5U6UUg==") format("woff2");
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: "DM Sans", system-ui, sans-serif;
+  color: #191635;
+  background: #fcfbff;
+}
+main {
+  min-height: 100vh;
+  min-height: 100svh;
+  display: grid;
+  place-items: center;
+  position: relative;
+  isolation: isolate;
+  padding: 2rem 1rem;
+  background:
+    radial-gradient(ellipse 66% 80% at 0% 0%, #efecff, transparent 87%),
+    radial-gradient(ellipse 60% 85% at 100% 100%, #e8faf6, transparent 88%),
+    #fcfbff;
+}
+.type {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  user-select: none;
+  z-index: -1;
+  font: italic 400 min(60vw, 79vh) / 1 "Fraunces", serif;
+}
+.type::before,
+.type::after {
+  position: absolute;
+  color: transparent;
+  -webkit-text-stroke: max(1px, .0022em) #5139ba25;
+}
+.type::before {
+  content: "a";
+  left: -.147em;
+  top: -.305em;
+  transform: rotate(-15deg);
+}
+.type::after {
+  content: "&";
+  font-size: .83em;
+  bottom: -.254em;
+  right: -.18em;
+  transform: rotate(12deg);
+  -webkit-text-stroke-color: #10887925;
+}
+.brand {
+  display: grid;
+  justify-items: center;
+  text-align: center;
+  padding-bottom: .25rem;
+}
+img {
+  width: clamp(6.5rem, min(30vw, 17vh), 9rem);
+  height: auto;
+  border-radius: 26%;
+  box-shadow: 0 .85rem 2rem -.8rem #3625a94a, 0 2px 6px #3520bc0d;
+}
+h1 {
+  font-size: clamp(2.6rem, min(16vw, 10.8vh), 5.75rem);
+  font-weight: 700;
+  line-height: 1.08;
+  letter-spacing: -.045em;
+  margin: .32em .045em 0 0;
+}
+p {
+  font-size: clamp(1rem, 4.65vw, 1.55rem);
+  line-height: 1.5;
+  color: #56536f;
+  letter-spacing: -.025em;
+  margin: .39em 0 0;
+  text-wrap: balance;
+}
+.word {
+  position: relative;
+  display: inline-block;
+}
+.word svg {
+  width: 100%;
+  height: .3em;
+  position: absolute;
+  left: 0;
+  bottom: -.1em;
+}
+.github {
+  display: grid;
+  place-items: center;
+  width: 3rem;
+  height: 3rem;
+  margin-top: clamp(1.25rem, 3.8vh, 2.25rem);
+  border-radius: 50%;
+  color: #24292f;
+}
+.github:hover { background-color: #eae8fa; }
+.github:focus-visible { outline: 3px solid #4034bd; outline-offset: 3px; }
+::selection { background: #b2f6db; color: #191635; }
+@media (max-aspect-ratio: 4/5) {
+  .type { font-size: min(94vw, 53vh); }
+  .type::before { top: -.31em; }
+  .type::after { bottom: -.254em; }
+  h1 { margin-top: .42em; }
+  p { margin-top: .65em; }
+}
+@media (max-height: 43rem) and (max-width: 30rem) {
+  .type { font-size: min(80vw, 42vh); }
+}
+.error img { width: clamp(4.5rem, 14vh, 7rem); }
+.error h1, .error p, .home { font-family: system-ui, sans-serif; }
+.home {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  margin-top: 1.5rem;
+  color: #3829b8;
+  text-underline-offset: .22em;
+}
+.home:focus-visible { outline: 3px solid #4034bd; outline-offset: .3rem; }
+@media (max-height: 30rem) {
+  img { width: 4.75rem; }
+  p { font-size: 1rem; }
+  .github { margin-top: .75rem; }
+  main { padding-block: 1rem; }
+}
+@media (forced-colors: active) {
+  .type { display: none; }
+}
+  
+
+/* Embedded fonts
+Copyright 2018 The Fraunces Project Authors (https://github.com/undercasetype/Fraunces)
+Copyright 2014 The DM Sans Project Authors (https://github.com/googlefonts/dm-fonts)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+https://scripts.sil.org/OFL
+
+
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+ */
